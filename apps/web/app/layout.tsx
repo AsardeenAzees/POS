@@ -4,8 +4,9 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "POS",
-  description: "Local POS SaaS workspace foundation",
+  title: "Lanka Books POS",
+  description: "Local production-oriented POS MVP demo",
+  manifest: "/manifest.webmanifest",
 };
 
 type RootLayoutProps = Readonly<{

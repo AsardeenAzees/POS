@@ -4,4 +4,5 @@
 **/node_modules
 **/.turbo
 pnpm-lock.yaml
+CODEX_*.md
 *.tsbuildinfo

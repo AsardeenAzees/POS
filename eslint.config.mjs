@@ -12,6 +12,7 @@ export default defineConfig(
       "**/dist/**",
       "**/next-env.d.ts",
       "**/node_modules/**",
+      "**/public/**/*.js",
     ],
   },
   js.configs.recommended,

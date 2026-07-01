@@ -6,12 +6,19 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
+      "default": "./src/index.ts"
+    },
+    "./seed": {
+      "types": "./dist/seed.d.ts",
+      "default": "./src/seed.ts"
     }
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "vitest run",
     "typecheck": "tsc -p tsconfig.test.json --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4.4.3"
   }
 }
